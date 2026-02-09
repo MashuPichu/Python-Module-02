@@ -6,7 +6,7 @@
 #  By: klucchin <klucchin@student.42.fr>         +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/02/07 13:13:05 by klucchin        #+#    #+#               #
-#  Updated: 2026/02/07 17:14:27 by klucchin        ###   ########.fr        #
+#  Updated: 2026/02/09 16:57:43 by klucchin        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 
@@ -47,30 +47,27 @@ def test_garden():
             print("Caught a garden error:", e)
 
 
-
-
 def main():
     print("=== Custom Garden Errors Demo ===")
-    
+
     try:
         print("Testing PlantError...")
         check_plant("tomato")
     except PlantError as e:
         print(f"Caught PlantError: {e}")
-    
+
     try:
         print("Testing WaterError...")
         check_water(2)
     except WaterError as e:
         print(f"Caught WaterError: {e}")
-    
+
     print("Testing catching all garden errors...")
-    
+
     test_garden()
-    
+
     print("All custom error types work correctly!")
 
 
 if __name__ == "__main__":
     main()
-
